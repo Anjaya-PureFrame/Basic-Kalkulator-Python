@@ -1,2 +1,2 @@
 # Basic-Kalkulator-Python
-System Kalkulator sederhana dari bahasa python.
+System Kalkulator sederhana yang di kembangkan melalui bahasa python.
